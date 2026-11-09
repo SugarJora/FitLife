@@ -116,6 +116,7 @@ def get_bmi_category(bmi):
 # Переменные добавлены в связи с ошибкой
 # FCS100 - множество вычислений в f-string
 separator = '=' * LENGTH_FRAME
+separator_dash = '-' * LENGTH_FRAME
 
 # str.center(width) для выравнивания по центру блока
 title = 'FITLIFE'.center(LENGTH_FRAME)
@@ -132,12 +133,12 @@ print(f"""
 {separator}
 {greeting_line}
 {description_line}
-{'-' * LENGTH_FRAME}
+{separator_dash}
 Краткая сводка:
-- максимальный возраст человека 120 лет;
-- максимальный рост человека 3 метра;
-- максимальный вес человека 600 кг.
-{'-' * LENGTH_FRAME}
+- максимальный возраст человека {MAX_AGE} {get_age_suffix(MAX_AGE)};
+- максимальный рост человека {MAX_HEIGHT} м.;
+- максимальный вес человека {MAX_WEIGHT} кг.
+{separator_dash}
 """)
 
 # Ввод данных
