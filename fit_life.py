@@ -80,6 +80,7 @@ def get_weight():
         if validate_data(weight, MIN_WEIGHT, MAX_WEIGHT):
             return weight
 
+# comment
 
 def get_height():
     """Ввод роста"""
