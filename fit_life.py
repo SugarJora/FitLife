@@ -26,6 +26,11 @@ BMI_CATEGORIES = [
 ]
 
 
+#test
+
+
+print('Добро пожаловать в программу FitLife!')
+
 def validate_data(value, min_value, max_value):
     """Проверка, входит ли значение в допустимый диапазон."""
     if value <= min_value:
